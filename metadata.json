@@ -1,0 +1,5 @@
+{
+  "name": "Análisis de Ventas",
+  "description": "Dashboard interactivo para análisis de ventas con carga de archivos Excel y CSV.",
+  "requestFramePermissions": []
+}

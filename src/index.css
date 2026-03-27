@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Colors from Reference Image */
+  --color-dashboard-sidebar: #0D2B45;
+  --color-dashboard-bg: #1A535C;
+  --color-dashboard-card-teal: #4ECDC4;
+  --color-dashboard-accent-orange: #FF6B6B;
+  --color-dashboard-accent-yellow: #FFE66D;
+  
+  /* Gradients */
+  --background-image-gradient-teal: linear-gradient(135deg, #4ECDC4 0%, #1A535C 100%);
+  --background-image-gradient-blue: linear-gradient(135deg, #6A5ACD 0%, #483D8B 100%);
+  --background-image-gradient-green: linear-gradient(135deg, #76b852 0%, #8DC26F 100%);
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-dashboard-bg)] text-slate-900 antialiased font-sans;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+}
+
+.glass-card {
+  @apply bg-white/95 backdrop-blur-sm border border-white/20 shadow-xl rounded-[2.5rem];
+}
+
+.gradient-card-teal {
+  background: var(--background-image-gradient-teal);
+  @apply text-white rounded-[2.5rem] shadow-lg;
+}
+
+.gradient-card-blue {
+  background: var(--background-image-gradient-blue);
+  @apply text-white rounded-[2.5rem] shadow-lg;
+}
+
+.gradient-card-green {
+  background: var(--background-image-gradient-green);
+  @apply text-white rounded-[2.5rem] shadow-lg;
+}
+
+.sidebar-item-active {
+  @apply bg-white/10 border-l-4 border-dashboard-card-teal;
+}
+
